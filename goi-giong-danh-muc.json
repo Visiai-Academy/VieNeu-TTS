@@ -1,0 +1,37 @@
+{
+ "phien_ban": "2026.12.16",
+ "size": 150040529,
+ "sha256": "e60cad0bf3c9ce4575bb92283565b4c53254df06e098643cd9343a9ae4dc2db7",
+ "phan": [
+  {
+   "ten": "goi-giong-1-cua-6.bin",
+   "size": 25165824,
+   "sha256": "d8043b22ff08b67bf267a410bd653893995065c2b694ce60df58df82ed290be2"
+  },
+  {
+   "ten": "goi-giong-2-cua-6.bin",
+   "size": 25165824,
+   "sha256": "45b475e594a993b8a4b7bc29e45ea9ab2c9b9005ac67d044c898c1c3ebeb8326"
+  },
+  {
+   "ten": "goi-giong-3-cua-6.bin",
+   "size": 25165824,
+   "sha256": "855eb8dae4210f5c694c165e6bf17cee4eca13bff272ab8c63b0d942f274cdbb"
+  },
+  {
+   "ten": "goi-giong-4-cua-6.bin",
+   "size": 25165824,
+   "sha256": "685ef067bdeb474326eb1ac00243ee4a5fa3eb75440715ccb370eed30486e43c"
+  },
+  {
+   "ten": "goi-giong-5-cua-6.bin",
+   "size": 25165824,
+   "sha256": "fbbb88845e0384045fb76ae874f07ded08a8bf19f81a1a4c98f0b0c519a66cc9"
+  },
+  {
+   "ten": "goi-giong-6-cua-6.bin",
+   "size": 24211409,
+   "sha256": "c251e241d58cafeadc21dd5f2e953191926f03123274e177b428635feed59905"
+  }
+ ]
+}
